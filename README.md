@@ -30,4 +30,7 @@ Geolocation, localStorage and Notification features.
 
 ## Project info
 Software Engineering PBL, NUTECH, CS25-C. Instructor: Ms. Saima Yasmeen.
-Team: [add names]
+Team:Rabia(f25605359)
+ishayil eman(f25605358)
+Jaweria khan (f25605319)
+
