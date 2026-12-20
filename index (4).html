@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islamabad Bus Tracker</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><span>ISB</span>Islamabad Bus Tracker</h1>
+  <nav role="tablist">
+    <button role="tab" data-v="student" aria-selected="true">Student</button>
+    <button role="tab" data-v="driver" aria-selected="false">Driver</button>
+    <button role="tab" data-v="admin" aria-selected="false">Admin</button>
+  </nav>
+</header>
+<main><section id="side" aria-live="polite"></section><div id="map" role="application" aria-label="Live bus map"></div></main>
+<div id="toast" role="alert"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
